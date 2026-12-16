@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "module_version": "v0.1.4",
+  "source_commit": "bfb82e6f7b006c388028b703c5e24da92528f772",
+  "data_revision": "browser-269fba07cce9aef8",
+  "products": {
+    "chrome": {
+      "profile_id": "chrome/159/windows",
+      "version": "159.0.8154.108"
+    },
+    "firefox": {
+      "profile_id": "firefox/162/windows",
+      "version": "162.0.1"
+    },
+    "edge": {
+      "profile_id": "edge/159/windows",
+      "version": "159.0.4402.55"
+    }
+  }
+}
