@@ -1,0 +1,21 @@
+name: Propose verified browser upgrade
+
+on:
+  schedule:
+    - cron: '43 3,7,11,15,19,23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: browser-dependency-proposal
+  cancel-in-progress: false
+
+jobs:
+  propose:
+    uses: FastTLS/imitate/.github/workflows/consumer-updates.yml@6da02f72a14ee80d07507dba731286ce558ee065
+    with:
+      updater_ref: 6da02f72a14ee80d07507dba731286ce558ee065
