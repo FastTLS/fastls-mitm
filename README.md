@@ -1,6 +1,8 @@
 # Fastls MITM 代理
 
-v0.1.4：固定 imitate v0.1.3，更新 Chrome 158、Edge 158 和 Firefox 160 的 Windows 配置；显式使用 chrome158、edge158、firefox160，既有默认 selector 保持兼容。Go 核心 v0.2.1、profile v0.1.1、ftransport v0.1.2 保持。证据范围与每日维护见 [imitate](https://github.com/FastTLS/imitate/blob/v0.1.3/tools/maintenance/README.md)。下方旧版本说明保留历史范围。
+v0.1.5（2026-12-17）：固定 imitate v0.1.4（`browser-269fba07cce9aef8`），包含 Chrome 159、Edge 159 和 Firefox 162 的 Windows 配置；显式使用 `chrome159`、`edge159`、`firefox162`。Go 核心 v0.2.1、profile v0.1.1、ftransport v0.1.2 及现有地址策略、审计和五秒停机契约保持。正式产物、摘要与来源见 [v0.1.5](https://github.com/FastTLS/fastls-mitm/releases/tag/v0.1.5)，证据范围见 [imitate](https://github.com/FastTLS/imitate/releases/tag/v0.1.4)。下方旧版本段落为历史记录。
+
+历史 v0.1.4：固定 imitate v0.1.3，更新 Chrome 158、Edge 158 和 Firefox 160 的 Windows 配置；显式使用 chrome158、edge158、firefox160，既有默认 selector 保持兼容。Go 核心 v0.2.1、profile v0.1.1、ftransport v0.1.2 保持。证据范围与每日维护见 [imitate](https://github.com/FastTLS/imitate/blob/v0.1.3/tools/maintenance/README.md)。下方旧版本说明保留历史范围。
 
 v0.1.3：固定核心 Go v0.2.1、profile v0.1.1、ftransport/imitate v0.1.2，继承 H3 连接回收修正；现有地址策略、审计和停机契约保持。
 
@@ -10,7 +12,9 @@ v0.1.3：固定核心 Go v0.2.1、profile v0.1.1、ftransport/imitate v0.1.2，�
 
 [完整代理说明](MITM_PROXY.md) · [委托模式](DELEGATE_EXAMPLE.md) · [发布包](https://github.com/FastTLS/fastls-mitm/releases)
 
-当前发行目标为 **v0.1.2**，固定核心 `v0.1.3-0.20261030152832-0dc4eea0f32e`；可信地址策略与未指定目标拒绝见 [ADDRESS_POLICY.md](ADDRESS_POLICY.md)。旧二进制须升级才能获得修正。
+当前发行版本为 **v0.1.5**，固定核心 **v0.2.1**；可信地址策略与未指定目标拒绝继续适用。
+
+历史 **v0.1.2** 固定核心 `v0.1.3-0.20261030152832-0dc4eea0f32e`；可信地址策略与未指定目标拒绝见 [ADDRESS_POLICY.md](ADDRESS_POLICY.md)。旧二进制须升级才能获得修正。
 
 ## 安装与启动
 
