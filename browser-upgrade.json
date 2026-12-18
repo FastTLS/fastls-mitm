@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "module_version": "v0.1.4",
-  "source_commit": "bfb82e6f7b006c388028b703c5e24da92528f772",
-  "data_revision": "browser-269fba07cce9aef8",
+  "module_version": "v0.1.5",
+  "source_commit": "e27bbaaf27d69192afdb6b6dfc24e0f38380a1d5",
+  "data_revision": "browser-01937bbdc97a975e",
   "products": {
     "chrome": {
       "profile_id": "chrome/159/windows",
-      "version": "159.0.8154.108"
+      "version": "159.0.8154.113"
     },
     "firefox": {
       "profile_id": "firefox/162/windows",
@@ -14,7 +14,7 @@
     },
     "edge": {
       "profile_id": "edge/159/windows",
-      "version": "159.0.4402.55"
+      "version": "159.0.4402.70"
     }
   }
 }
